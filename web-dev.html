@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="id" class="scroll-smooth">
+<html lang="en" class="scroll-smooth">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -41,10 +41,10 @@
     <nav class="sticky top-0 z-50 glass-panel border-b border-white/10 px-6 md:px-16 py-4 flex justify-between items-center shadow-lg">
         <a href="index.html" class="text-xl font-bold tracking-tight text-white uppercase tracking-widest hover:opacity-80 transition">SODIKIN MUHTADUN</a>
         <div class="hidden md:flex gap-8 text-sm font-medium text-gray-400">
-            <a href="index.html" class="hover:text-white transition flex items-center gap-2">&larr; Kembali ke Beranda</a>
+            <a href="index.html" class="hover:text-white transition flex items-center gap-2">&larr; Back to Home</a>
         </div>
         <a href="index.html#contact" class="px-5 py-2.5 bg-white hover:bg-gray-200 text-black text-sm font-bold rounded-md shadow-md transition uppercase tracking-wider">
-            Hubungi Saya
+            Contact Me
         </a>
     </nav>
 
@@ -55,7 +55,7 @@
             </div>
             <h1 class="text-4xl md:text-5xl font-extrabold text-white mb-4 tracking-tight">Web Development & SaaS</h1>
             <p class="text-gray-400 text-base md:text-lg font-light leading-relaxed">
-                Proyek pengembangan aplikasi web, integrasi API, dan pemanfaatan AI yang saya bangun secara mandiri.
+                Web application development, API integration, and AI-powered projects that I have built independently.
             </p>
         </div>
     </header>
@@ -64,7 +64,7 @@
     <section class="py-16 px-6 md:px-16 max-w-7xl mx-auto flex-grow w-full">
         <div id="portfolio-container" class="grid md:grid-cols-2 gap-10">
             <div class="col-span-full text-center py-10">
-                <p class="text-gray-400 animate-pulse font-light">Memuat data portofolio dari database...</p>
+                <p class="text-gray-400 animate-pulse font-light">Loading portfolio data from the database...</p>
             </div>
         </div>
     </section>
@@ -100,7 +100,7 @@
                 container.innerHTML = ''; 
 
                 if(querySnapshot.empty) {
-                    container.innerHTML = '<div class="col-span-full text-center py-10 text-gray-500 font-light">Belum ada portofolio di kategori ini. Tambahkan via Admin.</div>';
+                    container.innerHTML = '<div class="col-span-full text-center py-10 text-gray-500 font-light">No portfolio items in this category yet. Add them via Admin.</div>';
                     return;
                 }
 
@@ -119,7 +119,7 @@
                                     ${data.description}
                                 </p>
                                 <div class="flex gap-4 mt-auto">
-                                    <a href="${data.link}" target="_blank" class="flex-1 py-3 bg-white hover:bg-gray-200 text-black text-center text-xs font-bold uppercase tracking-wider rounded-md transition">Kunjungi Tautan &rarr;</a>
+                                    <a href="${data.link}" target="_blank" class="flex-1 py-3 bg-white hover:bg-gray-200 text-black text-center text-xs font-bold uppercase tracking-wider rounded-md transition">Visit Link &rarr;</a>
                                 </div>
                             </div>
                         </div>
@@ -127,8 +127,8 @@
                     container.innerHTML += cardHTML;
                 });
             } catch (error) {
-                console.error("Error mengambil data:", error);
-                container.innerHTML = '<div class="col-span-full text-center py-10 text-red-400 font-light">Gagal memuat data dari database.</div>';
+                console.error("Error fetching data:", error);
+                container.innerHTML = '<div class="col-span-full text-center py-10 text-red-400 font-light">Failed to load data from the database.</div>';
             }
         }
 
